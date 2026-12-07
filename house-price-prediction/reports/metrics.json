@@ -1,0 +1,22 @@
+{
+  "best_model": "GradientBoosting",
+  "best_params": {
+    "subsample": 0.7,
+    "n_estimators": 500,
+    "min_samples_leaf": 5,
+    "max_depth": 4,
+    "learning_rate": 0.05
+  },
+  "train": {
+    "r2": 0.9836618683472885,
+    "mae": 12338.994886411263,
+    "rmse": 17365.232796683373,
+    "mape_pct": 4.7352274746094185
+  },
+  "test": {
+    "r2": 0.969977100267104,
+    "mae": 16879.650231752563,
+    "rmse": 23414.062996995905,
+    "mape_pct": 6.448807213755808
+  }
+}
